@@ -59,8 +59,8 @@
 <!--<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Jenil527&" alt="Jenil527" /></p>-->
  <!-- <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="Jenil527's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api/?username=Jenil527&show_icons=true&include_all_commits=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/></a>-->
  
-  <!--<a href="https://github.com/anuraghazra/github-readme-stats"><img alt="Jenil527's Top Languages" src="https://Jenil52-github-readme-stats.vercel.app/api/top-langs/?username=Jenil527&langs_count=8&layout=compact&theme=dark&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide=Jupyter%20Notebook,Roff" height="192px"/></a>
-  <br/>-->
+  <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="Jenil527's Top Languages" src="https://Jenil52-github-readme-stats.vercel.app/api/top-langs/?username=Jenil527&langs_count=8&layout=compact&theme=dark&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide=Jupyter%20Notebook,Roff" height="192px"/></a>
+  <br/>
 <!--
 **Jenil527/Jenil527** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
